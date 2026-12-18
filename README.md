@@ -1,44 +1,62 @@
-<h1 align="center">Hi, I'm Umutcan 👋</h1>
-
 <p align="center">
-  <b>Backend developer building fast, secure services in Go, TypeScript and Rust.</b>
+  <img src="./assets/header.png" width="100%" alt="Umutcan Algan. Backend developer, Go, TypeScript and Rust."/>
 </p>
 
 <p align="center">
-  <sub>R&amp;D Software Developer @ Natilon &nbsp;·&nbsp; Information Systems Engineering @ Piri Reis University '27 &nbsp;·&nbsp; Istanbul</sub>
+  <a href="https://ucanalgan.github.io/personalWeb/"><b>Portfolio</b></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/umutcanalgan/"><b>LinkedIn</b></a> &nbsp; / &nbsp;
+  <a href="mailto:umutcanalgan91@gmail.com"><b>Get in touch</b></a>
 </p>
 
 <br/>
 
-> **Now**
-> - Building Go backend services at **Natilon**
-> - Shipping **Islora v1.1**, a Dynamic Island for Windows, written in Rust
+I'm **Umutcan**, a backend developer in Istanbul. I build fast, secure services in Go, TypeScript and Rust, currently as an R&amp;D Software Developer at **Natilon**.
+
+I study Information Systems Engineering at Piri Reis University ('27). Here you'll find the projects I build on the side: desktop apps, API infrastructure and a bit of machine learning.
+
+## On the workbench: Islora
+
+**A Dynamic Island for Windows 11, written in Rust.**
+
+Islora turns the top of the screen into a live, animated island for music, battery, Wi-Fi, timers and notifications. GPU-rendered animations, media controls, multi-monitor and DPI support, backed by 960+ tests.
+
+**Latest release: v1.1.0.**
+
+[View the code](https://github.com/ucanalgan/islora) · [Download the release](https://github.com/ucanalgan/islora/releases)
 
 ## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ucanalgan/islora"><b>islora</b></a><br/>
-      <sub>Dynamic Island–style desktop companion for Windows 11. GPU animations, media controls, 960+ tests.</sub><br/><br/>
-      <code>Rust</code> <code>Win32</code> <code>Direct2D</code>
+      <sub>01 / BACKEND · API</sub>
+      <h3><a href="https://github.com/ucanalgan/APIgateaway">APIgateaway</a></h3>
+      <p>Framework-agnostic API gateway and rate limiter: auth, circuit breaker, caching and load balancing, with 95% test coverage.</p>
+      <p><code>TypeScript</code> <code>Fastify</code> <code>Redis</code> <code>PostgreSQL</code></p>
+      <p><a href="https://github.com/ucanalgan/APIgateaway"><b>View the code →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ucanalgan/APIgateaway"><b>APIgateaway</b></a><br/>
-      <sub>Framework-agnostic API gateway and rate limiter: auth, circuit breaker, caching, load balancing. 95% test coverage.</sub><br/><br/>
-      <code>TypeScript</code> <code>Fastify</code> <code>Redis</code> <code>PostgreSQL</code>
+      <sub>02 / ML · SPEECH</sub>
+      <h3><a href="https://github.com/ucanalgan/CRNN-Automatic-Speech-Recognition">CRNN Speech Recognition</a></h3>
+      <p>CNN + BiLSTM + CTC speech recognizer trained on LibriSpeech. KenLM fusion cut word error rate by 46% (22.55% → 12.17%) without retraining.</p>
+      <p><code>Python</code> <code>PyTorch</code> <code>KenLM</code></p>
+      <p><a href="https://github.com/ucanalgan/CRNN-Automatic-Speech-Recognition"><b>View the code →</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ucanalgan/CRNN-Automatic-Speech-Recognition"><b>CRNN Speech Recognition</b></a><br/>
-      <sub>CNN + BiLSTM + CTC speech recognizer trained on LibriSpeech. KenLM fusion cut word error rate by 46% (22.55% → 12.17%) without retraining.</sub><br/><br/>
-      <code>Python</code> <code>PyTorch</code> <code>KenLM</code>
+      <sub>03 / GO · CLI</sub>
+      <h3><a href="https://github.com/ucanalgan/linkpulse">linkpulse</a></h3>
+      <p>Concurrent URL health checker built on goroutines.</p>
+      <p><code>Go</code> <code>CLI</code> <code>concurrency</code></p>
+      <p><a href="https://github.com/ucanalgan/linkpulse"><b>View the code →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ucanalgan/linkpulse"><b>linkpulse</b></a><br/>
-      <sub>Concurrent URL health checker built on goroutines.</sub><br/><br/>
-      <code>Go</code> <code>CLI</code> <code>concurrency</code>
+      <sub>04 / WEB · PORTFOLIO</sub>
+      <h3><a href="https://github.com/ucanalgan/personalWeb">Personal portfolio</a></h3>
+      <p>React + Vite portfolio with live GitHub API data, deployed automatically with GitHub Actions.</p>
+      <p><code>React</code> <code>Vite</code> <code>GitHub Actions</code></p>
+      <p><a href="https://ucanalgan.github.io/personalWeb/"><b>Visit the site →</b></a></p>
     </td>
   </tr>
 </table>
@@ -52,7 +70,7 @@
 ## Experience
 
 | Role | Where | When |
-|---|---|---|
+| :--- | :--- | :--- |
 | **R&D Software Developer** | Natilon | Oct 2026 – Present |
 | **Software Development Intern** | Natilon | Jul 2026 – Aug 2026 |
 | **Backend Team Lead** · volunteer | Toplum Gönüllüleri Vakfı (TOG) | Feb 2026 – Present |
@@ -60,13 +78,11 @@
 | **IT Intern** | Bellcom Bilgisayar | Jul 2025 – Aug 2025 |
 | **IT Assistant** | Piri Reis University | Sep 2023 – Jun 2024 |
 
+<br/>
+
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/umutcanalgan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:umutcanalgan91@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-
-<p align="center">
-  <sub>Open to backend roles and collaboration. Reach out on LinkedIn or by email.</sub>
+  <b>Design. Build. Ship.</b><br/>
+  <sub>Open to backend roles and collaboration: <a href="mailto:umutcanalgan91@gmail.com">umutcanalgan91@gmail.com</a></sub>
 </p>
