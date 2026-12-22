@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.png" width="100%" alt="Umutcan Algan. Backend developer, Go, TypeScript and Rust."/>
+  <img src="./assets/header.png" width="100%" alt="Umutcan Algan. Backend developer."/>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <br/>
 
-I'm **Umutcan**, a backend developer in Istanbul. I build fast, secure services in Go, TypeScript and Rust, currently as an R&amp;D Software Developer at **Natilon**.
+I'm **Umutcan**, a backend developer in Istanbul. I build fast, secure services, currently as an R&amp;D Software Developer at **Natilon**.
 
 I study Information Systems Engineering at Piri Reis University ('27). Here you'll find the projects I build on the side: desktop apps, API infrastructure and a bit of machine learning.
 
@@ -18,11 +18,11 @@ I study Information Systems Engineering at Piri Reis University ('27). Here you'
 
 **A Dynamic Island for Windows 11, written in Rust.**
 
-Islora turns the top of the screen into a live, animated island for music, battery, Wi-Fi, timers and notifications. GPU-rendered animations, media controls, multi-monitor and DPI support, backed by 960+ tests.
+Islora shows what your PC is doing in a small pill at the top of the screen: music, timers, calendar, notifications and system changes. Drop files on it to send them to your phone with a QR code. Its accent color follows the album cover, and it stays out of the way in full screen games and videos.
 
-**Latest release: v1.1.0.**
+**Latest release: v1.3.0**, with signed, one-click updates.
 
-[View the code](https://github.com/ucanalgan/islora) · [Download the release](https://github.com/ucanalgan/islora/releases)
+[View the code](https://github.com/ucanalgan/islora) · [Download the latest release](https://github.com/ucanalgan/islora/releases/latest)
 
 ## Featured projects
 
@@ -52,20 +52,14 @@ Islora turns the top of the screen into a live, animated island for music, batte
       <p><a href="https://github.com/ucanalgan/linkpulse"><b>View the code →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <sub>04 / WEB · PORTFOLIO</sub>
-      <h3><a href="https://github.com/ucanalgan/personalWeb">Personal portfolio</a></h3>
-      <p>React + Vite portfolio with live GitHub API data, deployed automatically with GitHub Actions.</p>
-      <p><code>React</code> <code>Vite</code> <code>GitHub Actions</code></p>
-      <p><a href="https://ucanalgan.github.io/personalWeb/"><b>Visit the site →</b></a></p>
+      <sub>04 / OPEN SOURCE · DESKTOP</sub>
+      <h3><a href="https://github.com/ugrqn/Blessed-Line-Net">BlessedLine</a></h3>
+      <p>Internet usage and quota tracker for Windows and Linux. As a contributor, I built quota forecasts and early warnings, automatic quota renewal and the no-admin installer.</p>
+      <p><code>.NET 10</code> <code>WPF</code> <code>xUnit</code></p>
+      <p><a href="https://github.com/ugrqn/Blessed-Line-Net/pulls?q=is%3Apr+author%3Aucanalgan+is%3Amerged"><b>See my merged PRs →</b></a></p>
     </td>
   </tr>
 </table>
-
-## Tech
-
-<p>
-  <img src="https://skillicons.dev/icons?i=go,ts,nodejs,rust,py,cs,dotnet,react,nextjs,postgres,redis,mongodb,docker,git,linux&perline=15" alt="Go, TypeScript, Node.js, Rust, Python, C#, .NET, React, Next.js, PostgreSQL, Redis, MongoDB, Docker, Git, Linux"/>
-</p>
 
 ## Experience
 
