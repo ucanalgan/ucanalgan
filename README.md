@@ -65,12 +65,12 @@ Islora shows what your PC is doing in a small pill at the top of the screen: mus
 
 | Role | Where | When |
 | :--- | :--- | :--- |
-| **R&D Software Developer** | Natilon | Oct&nbsp;2026&nbsp;–&nbsp;Present |
-| **Software Development Intern** | Natilon | Jul&nbsp;2026&nbsp;–&nbsp;Aug&nbsp;2026 |
-| **Backend Team Lead** · volunteer | Toplum Gönüllüleri Vakfı (TOG) | Feb&nbsp;2026&nbsp;–&nbsp;Present |
-| **Frontend Developer** · volunteer | Vera Yazılım | Jan&nbsp;2026&nbsp;–&nbsp;Apr&nbsp;2026 |
-| **IT Intern** | Bellcom Bilgisayar | Jul&nbsp;2025&nbsp;–&nbsp;Aug&nbsp;2025 |
-| **IT Assistant** | Piri Reis University | Sep&nbsp;2023&nbsp;–&nbsp;Jun&nbsp;2024 |
+| **R&D Software Developer** | Natilon | Oct&nbsp;2026&nbsp;–&#8288;&nbsp;Present |
+| **Software Development Intern** | Natilon | Jul&nbsp;2026&nbsp;–&#8288;&nbsp;Aug&nbsp;2026 |
+| **Backend Team Lead** · volunteer | Toplum Gönüllüleri Vakfı (TOG) | Feb&nbsp;2026&nbsp;–&#8288;&nbsp;Present |
+| **Frontend Developer** · volunteer | Vera Yazılım | Jan&nbsp;2026&nbsp;–&#8288;&nbsp;Apr&nbsp;2026 |
+| **IT Intern** | Bellcom Bilgisayar | Jul&nbsp;2025&nbsp;–&#8288;&nbsp;Aug&nbsp;2025 |
+| **IT Assistant** | Piri Reis University | Sep&nbsp;2023&nbsp;–&#8288;&nbsp;Jun&nbsp;2024 |
 
 <br/>
 
