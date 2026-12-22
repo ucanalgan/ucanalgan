@@ -20,7 +20,7 @@ I study Information Systems Engineering at Piri Reis University ('27). Here you'
 
 Islora shows what your PC is doing in a small pill at the top of the screen: music, timers, calendar, notifications and system changes. Drop files on it to send them to your phone with a QR code. Its accent color follows the album cover, and it stays out of the way in full screen games and videos.
 
-**Latest release: v1.3.1**, with signed, one-click updates.
+<a href="https://github.com/ucanalgan/islora/releases/latest"><img src="https://img.shields.io/github/v/release/ucanalgan/islora?style=flat-square&amp;label=latest%20release&amp;color=0f766e" alt="Latest Islora release" valign="middle"/></a> &nbsp;with signed, one-click updates.
 
 [View the code](https://github.com/ucanalgan/islora) · [Download the latest release](https://github.com/ucanalgan/islora/releases/latest)
 
