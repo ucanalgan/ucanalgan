@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.png" width="100%" alt="Umutcan Algan. Backend developer."/>
+  <img src="./assets/profile.svg" width="100%" alt="ucanalgan. Backend developer in Istanbul, building fast, secure services."/>
 </p>
 
 <p align="center">
